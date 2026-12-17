@@ -131,4 +131,4 @@ The project design, data processing decisions, verification methodology, interpr
 - Keep `SPC_Verification.pyt`, `build_spc_database.py`, and `plot_verification_figures.py` together in the same directory.
 - Ensure internet access is available when building the database.
 - Run Tool 1 before Tool 2 because the plotting tool depends on the CSV exports.
-- A complete calendar-year run is recommended for the final 2025 annual analysis.
+- A complete calendar-year run is recommended for the final 2025 annual analysis, the seasonal and annual verification metrics will not run until a full year's worth of data is present. It takes about 2 hours for Tool 1 to process one calendar year.
